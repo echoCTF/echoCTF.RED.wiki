@@ -1,12 +1,3 @@
-# Post Installation Configuration of echoCTF
-
-## Configuring a CTF through the use of "sysconfig" keys
-
-## Setting up a very simple target
-
-## Passing challenge and target data to echoCTF
-
-## Administrative tasks
 
 ### Backing up your echoCTF GW server (OpenBSD)
 A simple way to backup everything you might need from your echoCTF GW server. Change the commands below with your paths and stuff.
@@ -23,7 +14,3 @@ tar -czf echoctfgw_root.tgz /root
 tar -czf echoctfgw_usr_local_sbin.tgz /usr/local/sbin
 tar -czf echoctfgw_var.tgz /var/!(log)
 ```
-### Changing DHCP ranges (OpenBSD)
-### Changing web server certificates
-### Configuring file upload size
-### Standard packet filtering management (OpenBSD)
