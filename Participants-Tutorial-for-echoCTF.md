@@ -1,39 +1,36 @@
-# Participant Tutorial for echoCTF Cloud Demo
+# Participant Tutorial for echoCTF
 
 ## OVERVIEW
-This is a tutorial on the participant user interface of the echoCTF Cloud demo platform. Experience of various competitions run through the platform has proved that the participant interface should be fairly easy to get used to. However, spending some time following this tutorial could prove of great value.
+This is a tutorial for participants of echoCTF based competitions. The platform interfaces are fairly easy to use, however, spending some time following this tutorial could prove of great value.
 
-## CONNECTING TO THE VPN
-Our VPN of choice is OpenVPN. The client configuration file has been emailed to you upon filling the registration form.
+## SIGNUP
+Visit the given url (usualy echoctf.red) and register for an account. Fill in the required details such as
+ * your username/nickname
+ * your email
+ * and your password _(Consider yourself warned to not reuse existing passwords)_
 
-### On Linux or Mac OS X
-Install OpenVPN and run: `sudo openvpn <your_client_config_file.ovpn>`
+Upon registration, you will receive an activation link to your given email. You activate your account by visiting the URL emailed to you and clicking the `Verify` button.
 
-### On Windows
-Install OpenVPN and run on an elevated cmd: `openvpn <your_client_config_file.ovpn>`
+## SIGNIN
+NOTE: The CTF and the UI may only be accessed through the VPN, depending on the type of event. 
 
-Note: Install and run OpenVPN through a user who has administrative privileges
-
-### On other OSes
-We may not include every OS in this tutorial. Please do your research if you do not already have OpenVPN installed.
-
-## COMPLETING REGISTRATION
-Upon connecting to the VPN, in order to start hacking, you will have to activate your account by visiting the URL emailed to you.
-
- * Choose your username/nickname
- * Choose and repeat your password _(Consider yourself warned to not reuse passwords,  especially on a CTF. **Your password will be stored in clear-text**)_
- * Click the `Activate` button
-
-## LOGGING IN 
-The CTF and the UI may only be accessed through the VPN. Upon completing your registration, the application will log you in automatically. However, If you have been  logged-out, please follow the instructions below in order to login to the application:
+Upon completing your registration, the application will log you in automatically. However, If you have been  logged-out, please follow the instructions below in order to login to the application:
  * Visit the homepage: https://echoctf.red
  * Click the `Login` button
  * Fill-in your username and password and press the `Login` button
 
-## GETTING STARTED
-Upon logging in, the application will redirect you to the homepage of the post-login functionality. Within the body of this page you will find information about the CTF.
+## CONNECTING TO THE VPN
+Our VPN of choice is OpenVPN. The client configuration file can be downloaded from your profile page.
 
-Furthermore, there are five (5) menu items you should visit:
+### On Linux or Mac OS X
+Install OpenVPN and run: `sudo openvpn echoCTF.ovpn`
+
+### On Windows
+Install OpenVPN and as administrator run the cmd: `openvpn echoCTF.ovpn`
+
+## GETTING STARTED
+Upon logging in, the application will redirect you to the homepage of the post-login functionality. Within this page you will find information about the CTF and its objectives. Spend some time to read the rules and various help material (instructions, faq etc) and familiarize your self with the web interface.
+
 * **Rules**: The rules of the CTF (read all rules very carefully)
 * **Help/Instructions**: Contains instructions on how to play the CTF
 * **Help/Objectives**: Contains the objectives of the CTF
@@ -43,11 +40,15 @@ Furthermore, there are five (5) menu items you should visit:
 It is strongly advised to visit these links in order to have the best possible start. Visiting the links in the order they are listed will aid you even further. You may also visit the links through the main menu of application at any time.
 
 ## REPORTING VULNERABILITIES
-Should you identify and exploit any vulnerability for which you think you should be awarded points for and does not lead to a treasure (flag), you should report it. This can be achieved through the Reports menu item. Please make sure you read the instructions carefully so you do not waste precious time during the CTF.
+NOTE: This functionality is not enabled on all installations.
+
+Should you identify and exploit any vulnerability for which you think you should be awarded extra points for, you should report it. This can be achieved through the Reports menu item. Please make sure you read the instructions carefully on how to submit a proper report, so you do not waste precious time during the CTF. 
+
+NOTE: On single day events (eg 8 hours), reports are processed every 1 hour.
 
 Once a report has been submitted, it is examined and approved or rejected with an appropriate comment by the administrators. Points awarded by a vulnerability report, that is accepted, is up to the administrator’s judgement as the Reports do not award standard points.
 
-## SCORES AND STREAMS
+## INFORMATION STREAMS
 There are two ways to keep track of your and other players’ progress.
  * **Live -> Stream**: The global activity stream where the latest activities (e.g. claimed treasures, global hints etc.) of all users are shown
  * **Live -> Player Scores**: The global player scoreboard
