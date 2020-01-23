@@ -11,6 +11,7 @@ mysqladmin create echoCTF
 mysql echoCTF<./echoCTF.RED/schemas/echoCTF.sql
 mysql echoCTF<./echoCTF.RED/schemas/echoCTF-routines.sql
 mysql echoCTF<./echoCTF.RED/schemas/echoCTF-triggers.sql
+mysql echoCTF<./echoCTF.RED/schemas/echoCTF-events.sql
 ```
 * Copy and edit the destination files accordingly
 ```sh
