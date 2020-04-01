@@ -5,8 +5,8 @@ The following pages include instructions for installing, configuring and running
 echoCTF.RED is comprised of a few separate components each of witch requires its own installation and configuration depending on the use case and event type.
 
 These components are are as follows:
-* frontend: Interface accessible by all (registered) users
-* backend: Interface and console commands accessible only by administrators
-* docker masters: Linux (debian) servers running `dockerd`
+* frontend: Web Interface accessible by all (registered) users
+* backend: Web Interface and console commands accessible only by administrators
+* docker masters: Servers running `dockerd` to run targets on
 * docker targets: docker containers running as targets
-* gateway server: (optional) If you want to manage and limit access to the targets
+* (optional) vpn gateway server: for remote access
